@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F5E,100:1D4ED8&height=280&text=Aashith%20CM&fontSize=55&fontColor=60A5FA&animation=twinkling&section=header&desc=Developer%20%7C%20Bot%20Creator%20%7C%20Tech%20Enthusiast&descSize=20&descAlignY=62&fontAlignY=38" width="100%"/>
 
@@ -68,7 +69,7 @@ I'm **Aashith CM**, a developer from Calicut, Kerala, India. I enjoy creating ap
 <div align="center">
 
 <a href="https://discord.com/users/1459163286552449189">
-<img src="https://discord.c99.nl/widget/theme-1/1459163286552449189.png" width="500" alt="Discord Live Presence"/>
+<img src="https://lanyard.cnrad.dev/api/1459163286552449189?theme=dark&bg=020617&animated=true&hideDiscrim=true&borderRadius=16px&idleMessage=Probably%20coding%20something..." alt="Discord Profile Card"/>
 </a>
 
 </div>
