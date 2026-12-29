@@ -1,5 +1,4 @@
-```html
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F5E,100:1D4ED8&height=280&text=Aashith%20CM&fontSize=55&fontColor=60A5FA&animation=twinkling&section=header&desc=Developer%20%7C%20Bot%20Creator%20%7C%20Tech%20Enthusiast&descSize=20&descAlignY=62&fontAlignY=38" width="100%"/>
 
@@ -66,18 +65,10 @@ I'm **Aashith CM**, a developer from Calicut, Kerala, India. I enjoy creating ap
 
 ---
 
-## Discord Live Presence
-
 <div align="center">
 
 <a href="https://discord.com/users/1459163286552449189">
-<img src="https://discord.c99.nl/widget/theme-1/1459163286552449189.png" width="500" alt="Aashith CM Discord Live Presence"/>
-</a>
-
-<br>
-
-<a href="https://discord.com/users/1459163286552449189">
-<img src="https://img.shields.io/badge/Discord-View%20Profile-1D4ED8?style=for-the-badge&logo=discord&logoColor=white"/>
+<img src="https://discord.c99.nl/widget/theme-1/1459163286552449189.png" width="500" alt="Discord Live Presence"/>
 </a>
 
 </div>
@@ -121,4 +112,3 @@ I'm **Aashith CM**, a developer from Calicut, Kerala, India. I enjoy creating ap
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F5E,100:1D4ED8&height=180&text=Learn.%20Build.%20Secure.%20Innovate.&fontSize=35&fontColor=60A5FA&animation=twinkling&section=footer&fontAlignY=65" width="100%"/>
 
 </div>
-```
